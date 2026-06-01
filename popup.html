@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkedIn Contactout</title>
+  <link rel="stylesheet" href="styles/popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>LinkedIn Contactout</h1>
+      <p class="subtitle">Find Email & Phone Numbers</p>
+    </header>
+
+    <main class="main">
+      <div id="status" class="status-message"></div>
+      
+      <div class="profile-info" id="profileInfo" style="display: none;">
+        <div class="profile-header">
+          <img id="profileImage" class="profile-image" src="" alt="Profile">
+          <div class="profile-details">
+            <h2 id="profileName"></h2>
+            <p id="profileTitle"></p>
+          </div>
+        </div>
+
+        <div class="contact-section">
+          <h3>Contact Information</h3>
+          
+          <div class="contact-item">
+            <label>Email:</label>
+            <div class="contact-value">
+              <input type="text" id="emailInput" readonly class="contact-input">
+              <button id="emailCopy" class="copy-btn">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <label>Phone:</label>
+            <div class="contact-value">
+              <input type="text" id="phoneInput" readonly class="contact-input">
+              <button id="phoneCopy" class="copy-btn">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-buttons">
+          <button id="findBtn" class="btn btn-primary">Find Contact Info</button>
+          <button id="exportBtn" class="btn btn-secondary">Export</button>
+        </div>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <p>Open a LinkedIn profile to get started</p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <a href="options.html">Settings</a> | <a href="#" id="supportLink">Support</a>
+    </footer>
+  </div>
+
+  <script src="js/popup.js"></script>
+</body>
+</html>
